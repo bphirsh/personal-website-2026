@@ -64,8 +64,10 @@
     r.style.colorScheme = n ? 'dark' : 'light';
     var metas = document.querySelectorAll('meta[name="theme-color"]');
     Array.prototype.forEach.call(metas, function (m) { m.setAttribute('content', t.bg); m.removeAttribute('media'); });
-    // The logo pictures pick their light or dark file by the theme, not the Mac.
-    Array.prototype.forEach.call(document.querySelectorAll('picture source[data-dark]'), function (s) { s.media = n ? 'all' : 'not all'; });
+    // The logos are the pigeon of the picked theme, day or night by the theme, not the Mac (Brian, 28 Nov 2026): one file per theme in media/themes, padded like the page logo. The <source> stays for a visitor without scripts.
+    var pigeon = '/workspace/media/themes/' + store.name + '-' + (n ? 'night' : 'day') + '.svg';
+    Array.prototype.forEach.call(document.querySelectorAll('picture source[data-dark]'), function (s) { s.media = 'not all'; });
+    Array.prototype.forEach.call(document.querySelectorAll('img[src*="/workspace/media/workspace-logo-"], img[data-pigeon]'), function (im) { im.setAttribute('data-pigeon', ''); if (im.getAttribute('src') !== pigeon) im.src = pigeon; });
     document.dispatchEvent(new CustomEvent('wstheme'));
   }
   function save() {}
