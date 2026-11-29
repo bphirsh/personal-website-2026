@@ -28,7 +28,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="manifest" href="/site.webmanifest">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&family=Saira:wght@300;400&family=Saira+Condensed:wght@700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #F4F1EC;
@@ -146,6 +146,12 @@
   .nav-menu-list a.menu-main span { display: flex; flex-direction: column; line-height: 1.25; }
   .nav-menu-list a.menu-main b { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 20px; letter-spacing: -0.2px; }
   .nav-menu-list a.menu-main small { font-size: 13px; font-weight: 400; color: var(--text-muted); }
+  /* Avol sits between: an icon and two lines like Workspace, a size down. */
+  nav .nav-links .nav-menu-list a.menu-second { gap: 12px; padding: 9px 14px 9px 14px; }
+  .nav-menu-list a.menu-second img { width: 36px; height: 36px; }
+  .nav-menu-list a.menu-second span { display: flex; flex-direction: column; line-height: 1.25; }
+  .nav-menu-list a.menu-second b { font-weight: 500; font-size: 15px; }
+  .nav-menu-list a.menu-second small { font-size: 12.5px; font-weight: 400; color: var(--text-muted); }
   nav .nav-links .nav-menu-list a.menu-side { gap: 10px; margin-top: 6px; padding: 9px 14px; font-size: 13px; color: var(--text-secondary); position: relative; }
   .nav-menu-list a.menu-side::before { content: ''; position: absolute; left: 12px; right: 12px; top: -4px; border-top: 1px solid rgba(26, 26, 26, 0.08); }
   .nav-menu-list a.menu-side img { width: 18px; height: 18px; }
@@ -463,6 +469,38 @@
 
   .about-text strong {
     font-weight: 500;
+  }
+
+  /* ── AVOL ── (Brian, 29 Nov 2026) a card in Avol's own look, as on avol.co: night navy, the drone photo, Saira Condensed capitals, IBM Plex Mono labels and its sky blue. Premium, but smaller and quieter than the Workspace card above it. */
+  .avol-card { padding: 0; background: #06080D; color: #E7ECF3; display: grid; grid-template-columns: 1.05fr 1fr; min-height: 380px; font-family: 'Saira', sans-serif; }
+  .avol-body { position: relative; z-index: 1; padding: 44px 44px 40px; display: flex; flex-direction: column; }
+  .avol-logo { width: 104px; height: auto; display: block; margin-bottom: 30px; }
+  .avol-eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 2px; text-transform: uppercase; color: #8C9BB0; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+  .avol-eyebrow::before { content: ''; width: 7px; height: 7px; background: #FF4D4D; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255, 77, 77, 0.18); }
+  .avol-title { font-family: 'Saira Condensed', 'Arial Narrow', sans-serif; font-weight: 800; text-transform: uppercase; font-size: clamp(34px, 4.6vw, 44px); line-height: 0.95; letter-spacing: -0.5px; margin-bottom: 16px; }
+  .avol-title span { color: #23AEE6; }
+  .avol-desc { font-weight: 300; font-size: 15.5px; line-height: 1.6; color: #B9C3D1; max-width: 360px; margin-bottom: 26px; }
+  .avol-btn { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; background: #23AEE6; color: #04131D; text-decoration: none; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12.5px; letter-spacing: 1.5px; text-transform: uppercase; padding: 13px 20px; border-radius: 2px; transition: background 0.2s; }
+  .avol-btn:hover { background: #4CC2F0; }
+  .avol-btn:focus-visible { outline: 2px solid #E7ECF3; outline-offset: 3px; }
+  .avol-photo { position: relative; overflow: hidden; }
+  .avol-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; transform: scale(1.9); transform-origin: 50% 55%; }
+  .avol-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #06080D 0%, rgba(6, 8, 13, 0.55) 22%, rgba(6, 8, 13, 0) 55%), linear-gradient(0deg, rgba(6, 8, 13, 0.75), rgba(6, 8, 13, 0) 45%); }
+  .avol-telemetry { position: absolute; z-index: 1; right: 22px; top: 22px; width: 190px; background: rgba(10, 16, 26, 0.72); border: 1px solid rgba(140, 155, 176, 0.25); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; }
+  .avol-telemetry div { display: flex; justify-content: space-between; padding: 3px 0; color: #8C9BB0; }
+  .avol-telemetry b { font-weight: 500; color: #E7ECF3; }
+  .avol-telemetry .eta b { color: #FF6B6B; }
+  .avol-stats { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; display: flex; gap: 26px; padding: 0 22px 20px; justify-content: flex-end; }
+  .avol-stats div { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase; color: #8C9BB0; text-align: right; }
+  .avol-stats b { display: block; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0; color: #E7ECF3; line-height: 1.1; }
+  @media (max-width: 680px) {
+    .card.avol-card { grid-template-columns: 1fr; padding: 0; }
+    .avol-photo { min-height: 240px; order: -1; }
+    .avol-photo::after { background: linear-gradient(0deg, #06080D 0%, rgba(6, 8, 13, 0) 50%); }
+    .avol-body { padding: 8px 28px 32px; }
+    .avol-telemetry { display: none; }
+    .avol-eyebrow { letter-spacing: 1.5px; }
+    .avol-stats { display: none; }
   }
 
   /* ── INTERESTS PILLS ── */
@@ -1053,6 +1091,7 @@
         <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="projects-menu">Projects<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="nav-menu-list" id="projects-menu">
           <a href="/workspace/" class="menu-main"><img class="ws-icon" src="/workspace/media/workspace-logo-light.svg" alt="" width="52" height="52"><span><b>Workspace</b><small>You and your agents, in one place</small></span></a>
+          <a href="#avol" class="menu-second"><img src="/media/avol/icon.svg" alt="" width="36" height="36"><span><b>Avol</b><small>Medical deliveries by drone</small></span></a>
           <a href="/better-tab-manager/" class="menu-side"><img src="/better-tab-manager/media/icon-128.png" alt="" width="18" height="18">Better Tab Manager</a>
         </div>
       </li>
@@ -1186,6 +1225,31 @@
     </div>
   </div>
 
+  <!-- AVOL: in Avol's own look (Brian, 29 Nov 2026). The photo and logo are Avol's, from avol.co. -->
+  <div class="card avol-card fade-in" id="avol">
+    <div class="avol-body">
+      <img class="avol-logo" src="/media/avol/logo-white.png" alt="Avol" width="600" height="101" loading="lazy" decoding="async">
+      <div class="avol-eyebrow">Also building · Medical drones</div>
+      <h2 class="avol-title">When minutes<br><span>save lives.</span></h2>
+      <p class="avol-desc">Avol flies blood, organs and tissue between hospitals by drone: the straight line over traffic, for no more than the cost of driving.</p>
+      <a class="avol-btn" href="https://www.avol.co" target="_blank" rel="noopener">Visit Avol <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="avol-photo" aria-hidden="true">
+      <img src="/media/avol/hero.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+      <div class="avol-telemetry">
+        <div>Flight <b>AVL-114</b></div>
+        <div>Payload <b>O− blood</b></div>
+        <div>Temp <b>+3.6°C</b></div>
+        <div>Alt <b>123 m</b></div>
+        <div class="eta">ETA <b>00:11:21</b></div>
+      </div>
+      <div class="avol-stats">
+        <div><b>8</b>States</div>
+        <div><b>1.3h</b>Saved per run</div>
+      </div>
+    </div>
+  </div>
+
   <!-- WRITING / SUBSTACK -->
   <div class="substack-section fade-in" id="writing">
     <div class="substack-carousel" id="substack-carousel">
@@ -1218,9 +1282,9 @@
   <!-- NOW -->
   <div class="card card-white fade-in" id="now">
     <div class="section-label">What I'm Up To Now</div>
-    <div class="now-heading">Building Workspace.</div>
+    <div class="now-heading">Building Workspace &amp; Emergency Medical Drones.</div>
     <p class="now-text">Most of my time goes into <a href="/workspace/">Workspace</a>, an app for Mac and Windows where you and your AI agents work in the same pages, databases and files. It's how I run my own work: my notes, projects and plans are plain files on my Mac that my agents read and change right alongside me. It's a free beta, and I ship a new version every week or two.</p>
-    <p class="now-text">I'm also helping a friend build emergency delivery drones for hospitals, for the trips where minutes matter: donor organs for transplants and blood for transfusions.</p>
+    <p class="now-text">I'm also helping a friend build <a href="https://www.avol.co" target="_blank" rel="noopener">Avol</a>, which flies emergency medical deliveries between hospitals by drone, for the trips where minutes matter: donor organs for transplants, matched blood for trauma bays, stem cells and lab samples. A drone flies the straight line over traffic and bridges, taking hours off a run, and it costs no more than sending the same run by road. I'm building the software behind it: the app couriers use for their deliveries and the dispatch site the team runs the fleet from.</p>
     <p class="now-text">If you use AI agents for real work, I'd love for you to <a href="/workspace/try/">try Workspace in your browser</a> and tell me what's missing.</p>
     <div class="now-image">
       <img src="5-levels-of-AI.jpg" alt="5 Levels of AI-Powered Productivity">
@@ -1720,7 +1784,7 @@ document.querySelectorAll('.nav-menu').forEach((menu) => {
   menu.addEventListener('focusout', (e) => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) set(false); });
 });
 
-// Workspace card (Brian, 28 Nov 2026): when the card comes into view, the window rises, the card bounces and the emojis explode out of it, then fall under gravity on their own clock, in a layer fixed to the screen, so a fast scroll doesn't rush them and a still page doesn't freeze them. Once the card has left the screen entirely, it is armed again and plays the next time it comes into view.
+// Workspace card (Brian, 28 Nov 2026): when the card comes into view, the window rises, the card bounces and the emojis explode out of it, then fall under gravity on their own clock, in a layer fixed to the screen, so a fast scroll doesn't rush them and a still page doesn't freeze them. Once the card has left the screen entirely, it is armed again and plays the next time it comes into view on the way down; the emojis fly from the card's sides out into the space beside the column.
 (() => {
   const wrap = document.getElementById('workspace');
   const layer = wrap && wrap.querySelector('.ws-emoji');
@@ -1741,6 +1805,7 @@ document.querySelectorAll('.nav-menu').forEach((menu) => {
   function burst() {
     const r = card.getBoundingClientRect();
     const vw = window.innerWidth, vh = window.innerHeight;
+    const margin = Math.max(0, r.left);  // the space beside the content column the emojis fly into
     const narrow = r.width < 500;
     const size = narrow ? 30 : 40;
     // They explode from the middle of the card's visible part, a little below its centre: from the window when it shows.
@@ -1756,10 +1821,11 @@ document.querySelectorAll('.nav-menu').forEach((menu) => {
       const a = Math.random();
       return {
         el,
-        x: r.left + r.width * (0.5 + side * Math.random() * 0.3),
-        y: cy + (Math.random() - 0.5) * 60,
-        vx: side * (narrow ? 60 + a * 220 : 120 + a * 520),
-        vy: -(narrow ? 650 + Math.random() * 450 : 700 + Math.random() * 500),
+        // From the card's left and right sides, out into the space beside the column (Brian, 29 Nov 2026).
+        x: r.left + r.width * (side < 0 ? 0.04 + Math.random() * 0.2 : 0.96 - Math.random() * 0.2),
+        y: cy + (Math.random() - 0.5) * 120,
+        vx: side * (narrow ? 80 + a * 200 : 220 + a * 260 + margin * (0.6 + a * 1.1)),
+        vy: -(narrow ? 600 + Math.random() * 450 : 450 + Math.random() * 500),
         spin: side * (120 + Math.random() * 360),
         scale: 0.8 + Math.random() * 0.5,
         delay: Math.pow(i / EMOJI.length, 1.5) * 0.35,  // a burst: most at once, a few trailing
@@ -1797,9 +1863,14 @@ document.querySelectorAll('.nav-menu').forEach((menu) => {
     if (alive) raf = requestAnimationFrame(step);
   }
 
+  // Only on the way down the page (Brian, 29 Nov 2026): scrolling back up into the card shows it at rest.
+  // The direction comes from the card itself: its top higher on screen than at the observer's last report means the page moved down.
+  let lastTop = Infinity;
   new IntersectionObserver((entries) => {
     for (const e of entries) {
-      if (e.isIntersecting && e.intersectionRatio >= 0.3 && armed) { armed = false; burst(); }
+      const top = e.boundingClientRect.top, goingDown = top < lastTop;
+      lastTop = top;
+      if (e.isIntersecting && e.intersectionRatio >= 0.3 && armed) { armed = false; if (goingDown) burst(); else wrap.classList.add('ws-played'); }
       else if (!e.isIntersecting) { armed = true; wrap.classList.remove('ws-played'); }
     }
   }, { threshold: [0, 0.3] }).observe(card);

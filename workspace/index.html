@@ -80,6 +80,12 @@
   if (dark.addEventListener) dark.addEventListener('change', f); else if (dark.addListener) dark.addListener(f);
   apply();
   document.addEventListener('DOMContentLoaded', apply);
+  // Every theme's pigeon is fetched and decoded once the page has loaded, so a style change swaps the logos in the same frame as the colours instead of waiting on the network (Brian, 29 Nov 2026).
+  var preloaded = [];
+  window.addEventListener('load', function () {
+    var go = function () { Object.keys(T).forEach(function (name) { ['day', 'night'].forEach(function (m) { var im = new Image(); im.src = '/workspace/media/themes/' + name + '-' + m + '.svg'; if (im.decode) im.decode().catch(function () {}); preloaded.push(im); }); }); };
+    if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 500);
+  });
 })();
 </script>
 <style>
