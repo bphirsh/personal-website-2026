@@ -56,8 +56,42 @@
     </div>
     <!-- Release notes (row "Release notes and terms on the website", 9 Nov 2026). Newest first. One section per published version: its number, its date, and what someone using the app would notice, in plain words. Write it at each release, from the app's Build Log, in the same voice as the rest of the site. At the same time, update the roadmap on /workspace/ (section#roadmap) and on /workspace/try/ (section#roadmap): move anything this release ships into a Shipped leg for its version, and take it out of Next, Soon or Future (Brian, 10 Nov 2026). -->
     <div class="doc">
+      <section class="release" id="v1.4.1">
+        <h2>1.4.1 <span class="latest">Latest</span></h2>
+        <time datetime="2026-12-07">7 December 2026</time>
+        <p>Small fixes: renames and moves show at once, folded sections stay folded, lists edit cleanly, and a lost picture can be found by name.</p>
+        <h3>🦋 Pages</h3>
+        <ul>
+          <li>Renaming or moving a page or folder shows at once, even while Workspace is still reading a folder.</li>
+          <li>What you type straight after naming a new page lands where the caret is, whether you press Enter, Tab or click into the page.</li>
+          <li>Folded sections stay folded when you leave a page and come back.</li>
+          <li>Deleting list items no longer leaves a gap, a blank line between two items can be closed with Backspace, and a pasted list item no longer gets a second bullet.</li>
+          <li>⌘Enter starts a new line inside the same paragraph, list item or quote, and Enter no longer breaks links, code or bold text.</li>
+          <li>A web link's card has a Name field as well as its address.</li>
+        </ul>
+        <h3>🖼️ Pictures</h3>
+        <ul>
+          <li>A picture a page can't find is looked for by name in your folder. One match is copied in beside the page, with Undo; several are shown as small pictures for you to choose from.</li>
+          <li>A missing picture shows the selection ring when you select it.</li>
+        </ul>
+        <h3>💪 Databases</h3>
+        <ul>
+          <li>Clicking a column header sorts by it again; click again to reverse the order.</li>
+          <li>Calendar items show their name first and the time after it.</li>
+          <li>Week starts on offers your computer's day, Monday, Sunday or Saturday.</li>
+        </ul>
+        <h3>🗂️ Around the app</h3>
+        <ul>
+          <li>The left bar ends with Add folder.</li>
+          <li>⌘⌫ (Ctrl+Backspace on Windows) deletes the selected items on a folder page.</li>
+          <li>In ⌘K, the result you moved to stays selected while more results arrive.</li>
+          <li>Text boxes have their own fill, so they read as places to type.</li>
+          <li>Changes no longer lists Workspace's own link updates as outside edits after a rename.</li>
+        </ul>
+      </section>
+
       <section class="release" id="v1.4.0">
-        <h2>1.4.0 <span class="latest">Latest</span></h2>
+        <h2>1.4.0</h2>
         <time datetime="2026-11-26">26 November 2026</time>
         <p>Secrets your agents can use without seeing them, Gallery, Calendar and Timeline views, footnotes, and several folders in the left bar at once.</p>
         <h3>🔐 Secrets</h3>
