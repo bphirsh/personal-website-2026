@@ -448,11 +448,11 @@
   .viz-folder small { font-size: 11px; }
   .fold { width: 58px; height: 44px; border-radius: 6px; background: linear-gradient(180deg, #7cb7f5, #4d97ec); position: relative; box-shadow: 0 6px 14px rgba(40,100,180,0.25); }
   .fold::before { content: ''; position: absolute; left: 0; top: -7px; width: 24px; height: 10px; border-radius: 4px 4px 0 0; background: #6aacf2; }
-  .viz-folder.big .fold { width: 74px; height: 56px; }
-  .pop { position: absolute; font-size: 16px; background: var(--win); border: 1px solid var(--win-line); border-radius: 8px; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; box-shadow: var(--chip-shadow); animation: popf 3s ease-in-out infinite; }
-  .pop1 { left: calc(50% - 74px); top: 20px; } .pop2 { right: calc(50% - 76px); top: 30px; animation-delay: -1s; } .pop3 { left: calc(50% + 34px); bottom: 18px; animation-delay: -2s; }
-  @keyframes popf { 50% { transform: translateY(-6px); } }
   .viz-chat { flex-direction: column; align-items: stretch; gap: 8px; padding: 14px; justify-content: center; }
+  .viz-hello { flex-direction: column; gap: 12px; padding: 14px; justify-content: center; }
+  .hello-card { font-size: 12px; line-height: 1.4; padding: 9px 13px; border-radius: 10px; background: var(--win); border: 1px solid var(--win-line); text-align: left; }
+  .hello-to { display: flex; align-items: center; gap: 10px; }
+  .hello-to i { width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 1px solid var(--win-line); display: flex; align-items: center; justify-content: center; }
   .bub { font-size: 12px; line-height: 1.4; padding: 7px 11px; border-radius: 12px; max-width: 88%; text-align: left; }
   .bub.me { align-self: flex-end; background: var(--text-primary); color: var(--bg); border-bottom-right-radius: 4px; }
   .bub.ai { align-self: flex-start; background: var(--win); border: 1px solid var(--win-line); border-bottom-left-radius: 4px; }
@@ -803,18 +803,18 @@
         <div class="n">1</div><h3>Download Workspace</h3><p>Free, for Macs with Apple silicon and Windows 11. Install it like any app and open it.</p>
       </div>
       <div class="step">
-        <div class="viz viz-vault" aria-hidden="true">
-          <span class="viz-folder big"><span class="fold"></span><small>My vault</small></span>
-          <span class="pop pop1">📄</span><span class="pop pop2">▦</span><span class="pop pop3">🖼️</span>
+        <div class="viz viz-hello" aria-hidden="true">
+          <span class="hello-card">Learn how Workspace works, then say hello.</span>
+          <span class="hello-to"><span class="viz-arrow">→</span><i><img src="/workspace/try/brand/claude-spark-clay.svg" alt="" width="22" height="22"></i><i><img src="/workspace/try/brand/openai-blossom-black.svg" alt="" width="36" height="36"></i></span>
         </div>
-        <div class="n">2</div><h3>Open a folder</h3><p>Start fresh, or pick a folder you already keep notes in.</p>
+        <div class="n">2</div><h3>Say hello to your agent</h3><p>Send Claude, ChatGPT or any other agent the setup prompt. It learns how Workspace works and introduces itself.</p>
       </div>
       <div class="step">
         <div class="viz viz-chat" aria-hidden="true">
           <div class="bub me">Set up a project for my launch, with a tasks database.</div>
           <div class="bub ai"><b>Claude</b> Done: made <u>Launch plan</u> and <u>Tasks</u>.</div>
         </div>
-        <div class="n">3</div><h3>Ask your agent</h3><p>Workspace teaches your agents how it works, so you can just ask.</p>
+        <div class="n">3</div><h3>Work together</h3><p>You and your agents share the same pages and databases. Write, plan, or just ask.</p>
       </div>
     </div>
 
@@ -1014,24 +1014,24 @@
       <div class="leg next">
         <h3>Next</h3>
         <ul>
+          <li><span class="e">📬</span>Inbox: everything your agents need from you, in one place</li>
           <li><span class="e">🔑</span>Use your own AI model keys in the app</li>
-          <li><span class="e">🧠</span>Agent learnings, a full loop: your agents save what they learn, you review it, and they use it next time</li>
         </ul>
       </div>
       <div class="leg">
         <h3>Soon</h3>
         <ul>
-          <li><span class="e">🤖</span>Agent workflows: lay out your agents' steps in a visual editor</li>
-          <li><span class="e">📬</span>Inbox: everything your agents need from you, in one place</li>
+          <li><span class="e">💻</span>Use Workspace on multiple devices</li>
+          <li><span class="e">🔄</span>Live syncing</li>
+          <li><span class="e">📱</span>iPhone and Android apps</li>
+          <li><span class="e">🧠</span>Agent learnings: your agents save what they learn, you review it, and they use it next time</li>
         </ul>
       </div>
       <div class="leg">
         <h3>Future</h3>
         <ul>
-          <li><span class="e">📱</span>iPhone and iPad app</li>
-          <li><span class="e">🤖</span>Android app</li>
-          <li><span class="e">🔄</span>Live syncing</li>
-          <li><span class="e">👥</span>Work together with other people in the same files</li>
+          <li><span class="e">🤖</span>Agent workflows: lay out your agents' steps in a visual editor</li>
+          <li><span class="e">👥</span>Collaborate with other people in the same files</li>
         </ul>
       </div>
       </div>
