@@ -56,8 +56,51 @@
     </div>
     <!-- Release notes (row "Release notes and terms on the website", 9 Nov 2026). Newest first. One section per published version: its number, its date, and what someone using the app would notice, in plain words. Write it at each release, from the app's Build Log, in the same voice as the rest of the site. At the same time, update the roadmap on /workspace/ (section#roadmap) and on /workspace/try/ (section#roadmap): move anything this release ships into a Shipped leg for its version, and take it out of Next, Soon or Future (Brian, 10 Nov 2026). -->
     <div class="doc">
+      <section class="release" id="v1.5.3">
+        <h2>1.5.3 <span class="latest">Latest</span></h2>
+        <time datetime="2026-12-20">20 December 2026</time>
+        <p>Filling many cells at once changes exactly the ones you picked, pictures show as soon as you add them, templates you can set for a whole folder, and secrets that hold a login.</p>
+        <h3>💪 Databases</h3>
+        <ul>
+          <li>Filling or clearing several cells always changes exactly the ones you selected.</li>
+          <li>Switching views always shows that view's own rows.</li>
+          <li>A new row stays where you added it while you fill it in.</li>
+        </ul>
+        <h3>🦋 Pages</h3>
+        <ul>
+          <li>A picture shows straight away when you add it.</li>
+          <li>Text you type under a folded heading stays outside the fold.</li>
+          <li>The outline rail scrolls when it's long.</li>
+          <li>The format popup shows which formatting the selected text already has.</li>
+        </ul>
+        <h3>🗂️ Folders and search</h3>
+        <ul>
+          <li>Moving and deleting files shows straight away.</li>
+          <li>Long lists can be shortened or folded away, and you can sort by the date something was created.</li>
+          <li>When several search results share a name, your favorites and folders come first, and empty folders can be found.</li>
+          <li>Go to File opens faster.</li>
+          <li>Windows stay quick while Workspace reads a large folder.</li>
+        </ul>
+        <h3>📄 PDFs</h3>
+        <ul>
+          <li>What you've just typed in a form is saved when you press ⌘S or quit.</li>
+          <li>When a change can't be saved, because the PDF is signed or another app changed it, Workspace offers to save a copy rather than lose it.</li>
+        </ul>
+        <h3>✨ Around the app</h3>
+        <ul>
+          <li>Templates: choose one to always use for new pages, folders or databases in a folder.</li>
+          <li>A secret can hold a login, with a user name you can see and a password you can't.</li>
+          <li>On the Mac, each window reopens on the desktop it was on.</li>
+        </ul>
+        <h3>🔄 If you sync a folder with another tool</h3>
+        <ul>
+          <li>If you share a folder between computers with Syncthing, iCloud Drive, Dropbox or another sync tool, update Workspace on all of them: until then, a view made on one may not show on the others, and 1.5.2 can remove views made on it.</li>
+          <li>In such a folder, change a database's fields and views in Workspace rather than in its README: a README edited there, by you or an agent, isn't applied, and its text is kept in History.</li>
+        </ul>
+      </section>
+
       <section class="release" id="v1.5.2">
-        <h2>1.5.2 <span class="latest">Latest</span></h2>
+        <h2>1.5.2</h2>
         <time datetime="2026-12-11">11 December 2026</time>
         <p>Checkboxes tick straight away again, undo shows you what it changed, and what you type in a table is saved as you go.</p>
         <h3>🦋 Pages</h3>
