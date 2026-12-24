@@ -56,8 +56,74 @@
     </div>
     <!-- Release notes (row "Release notes and terms on the website", 9 Nov 2026). Newest first. One section per published version: its number, its date, and what someone using the app would notice, in plain words. Write it at each release, from the app's Build Log, in the same voice as the rest of the site. At the same time, update the roadmap on /workspace/ (section#roadmap) and on /workspace/try/ (section#roadmap): move anything this release ships into a Shipped leg for its version, and take it out of Next, Soon or Future (Brian, 10 Nov 2026). -->
     <div class="doc">
+      <section class="release" id="v1.6.0">
+        <h2>1.6.0 <span class="latest">Latest</span></h2>
+        <time datetime="2026-12-24">24 December 2026</time>
+        <p>The Inbox: what your agents make for you, and anything waiting on your decision, in one list. Workspace stays in the menu bar so your agents can still reach it, typing is saved every few seconds, and pastes from the web keep their code, tables and links.</p>
+        <h3>📬 Inbox</h3>
+        <ul>
+          <li>What your agents make for you, and anything waiting on your decision, lands in one list at the top of the left bar.</li>
+          <li>Open an item to see it, mark it Done, or keep it under Saved for later.</li>
+          <li>For agents you set up before this version, press Copy prompt in the Inbox and paste it into their chat.</li>
+        </ul>
+        <h3>🔝 Menu bar</h3>
+        <ul>
+          <li>Workspace stays in the menu bar (the tray on Windows) when you close its windows, so your agents can still reach it. Choose Quit from its icon to stop it, or turn this off in Settings › Sync.</li>
+          <li>Settings › Sync can also start Workspace when you log in.</li>
+        </ul>
+        <h3>🦋 Pages</h3>
+        <ul>
+          <li>What you type is saved every few seconds, even if you never pause. Workspace asks before it quits while a page can't be saved.</li>
+          <li>Pasting from a web page or an email keeps its code, tables, to-dos and links, and always lands where you pasted it.</li>
+          <li>Undo brings back a picture you removed.</li>
+          <li>A page open in two windows stays the same in both.</li>
+          <li>Restoring an older version of an open page keeps the version you restored.</li>
+          <li>A deleted page or folder stays deleted.</li>
+          <li>Moving a page into its own folder keeps the links inside it working.</li>
+          <li>A page's properties start folded, wherever you open it.</li>
+        </ul>
+        <h3>💪 Databases</h3>
+        <ul>
+          <li>Undo, Restore and Keep mine no longer overwrite what someone else changed.</li>
+          <li>Deleting rows deletes exactly the ones you selected, even when a new row arrives.</li>
+          <li>Changing a column's type keeps any value it can't convert, in a column beside it.</li>
+          <li>Date filters include dates with a time, and changing the day keeps the time.</li>
+          <li>Exports include your files, and a PDF of a row shows its fields.</li>
+          <li>Renaming a select option no longer empties the views filtered on it.</li>
+        </ul>
+        <h3>📥 Imports</h3>
+        <ul>
+          <li>Importing from Notion brings the files in Files &amp; media columns, and keeps the links between databases.</li>
+          <li>Notion pages with pictures always import as pages, not folders.</li>
+        </ul>
+        <h3>🤖 Agents</h3>
+        <ul>
+          <li>A page that's open shows what an agent writes to it, without closing and opening it again.</li>
+          <li>Agents can link rows in different databases.</li>
+          <li>When an agent wants to use a secret on a new site, Workspace asks you instead of refusing.</li>
+          <li>Opening a folder no longer moves its own agent skills out of it. If an earlier version moved a project's skills, they're in <code>~/.agents/skills</code>, some named “skill (folder)”: move them back, or in a project kept in git, restore the deleted files.</li>
+        </ul>
+        <h3>✨ Around the app</h3>
+        <ul>
+          <li>Secrets has a new layout: your list on the left, the secret you open on the right, and a small popup for adding one.</li>
+          <li>Go to File finds names with accents, such as Café when you type cafe.</li>
+          <li>The way back is now a simple arrow throughout the app.</li>
+          <li>Inbox, Agents, Changes and Settings no longer have a Close button: press Escape, or click the page's name again.</li>
+          <li>Folder settings and folder emojis survive a move to a new Mac. If you moved Macs earlier and sync your notes with another tool, check that “Synced by another tool” is still on.</li>
+          <li>Restart to update brings back every window you had open, starting with the next update after this one.</li>
+        </ul>
+        <h3>🪟 Windows</h3>
+        <ul>
+          <li>Shutting down no longer loses the last few seconds of typing.</li>
+          <li>Deleting a file whose name ends in a dot or a space no longer deletes the wrong one.</li>
+          <li>A very large database can be renamed, moved or deleted while it's being backed up.</li>
+          <li>In high contrast, switches show whether they're on, and the selected item is marked.</li>
+          <li>Buttons no longer overlap in the smallest window.</li>
+        </ul>
+      </section>
+
       <section class="release" id="v1.5.3">
-        <h2>1.5.3 <span class="latest">Latest</span></h2>
+        <h2>1.5.3</h2>
         <time datetime="2026-12-20">20 December 2026</time>
         <p>Filling many cells at once changes exactly the ones you picked, pictures show as soon as you add them, templates you can set for a whole folder, and secrets that hold a login.</p>
         <h3>💪 Databases</h3>
