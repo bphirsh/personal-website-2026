@@ -56,8 +56,49 @@
     </div>
     <!-- Release notes (row "Release notes and terms on the website", 9 Nov 2026). Newest first. One section per published version: its number, its date, and what someone using the app would notice, in plain words. Write it at each release, from the app's Build Log, in the same voice as the rest of the site. At the same time, update the roadmap on /workspace/ (section#roadmap) and on /workspace/try/ (section#roadmap): move anything this release ships into a Shipped leg for its version, and take it out of Next, Soon or Future (Brian, 10 Nov 2026). -->
     <div class="doc">
+      <section class="release" id="v1.6.1">
+        <h2>1.6.1 <span class="latest">Latest</span></h2>
+        <time datetime="2026-12-26">26 December 2026</time>
+        <p>Deleted things go to the Trash and come back with ⌘Z, a sync program can no longer damage an open database, and large folders, long pages and agents are quicker.</p>
+        <h3>🗑️ Deleting</h3>
+        <ul>
+          <li>Deleted pages, folders and databases go straight to the Trash, and ⌘Z brings them back.</li>
+          <li>Deleting a role asks before its child roles go with it.</li>
+        </ul>
+        <h3>💪 Databases</h3>
+        <ul>
+          <li>A sync program such as Syncthing replacing a database's file while it's open no longer damages it, and the database's page says when Syncthing has left a copy of its file.</li>
+          <li>Open databases use less processor while idle.</li>
+          <li>Dragging columns on a board is smooth.</li>
+          <li>A Link cell offers and shows another database as a database, not a folder, including one made since.</li>
+          <li>While they load, a database's row count and Settings' Version history show a loading line, not a wrong answer.</li>
+        </ul>
+        <h3>🦋 Pages</h3>
+        <ul>
+          <li>Hovering a web link shows a preview card, for YouTube videos and posts on X too.</li>
+          <li>Typing in a long page, opening a large folder and Go to file use less processor.</li>
+          <li>Quick add no longer loses what you typed.</li>
+          <li>A numbered list keeps counting after a code block in an item.</li>
+        </ul>
+        <h3>🤖 Agents</h3>
+        <ul>
+          <li>Start an agent here shows the role as a card you click to change, with one button to start.</li>
+          <li>An agent's first new page after launch no longer takes 30 seconds, and its save is no longer refused when nothing else changed the page.</li>
+          <li>Agents can delete, rename and change the type of a database field, from the <code>workspace</code> command and from MCP.</li>
+          <li>Agents are told when a search couldn't run, not that nothing was found.</li>
+        </ul>
+        <h3>✨ Around the app</h3>
+        <ul>
+          <li>Settings search no longer flashes when you close it with Escape, and no longer shows a page's name twice.</li>
+          <li>A popup opened as the Inbox closes takes the keyboard.</li>
+        </ul>
+        <h3>🪟 Windows</h3>
+        <ul>
+          <li>Skills, help, error messages and What's new use Windows words.</li>
+        </ul>
+      </section>
       <section class="release" id="v1.6.0">
-        <h2>1.6.0 <span class="latest">Latest</span></h2>
+        <h2>1.6.0</h2>
         <time datetime="2026-12-24">24 December 2026</time>
         <p>The Inbox: what your agents make for you, and anything waiting on your decision, in one list. Workspace stays in the menu bar so your agents can still reach it, typing is saved every few seconds, and pastes from the web keep their code, tables and links.</p>
         <h3>📬 Inbox</h3>
