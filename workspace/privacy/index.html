@@ -47,27 +47,37 @@
     <div class="doc-head">
       <div class="section-label">Workspace</div>
       <h1 class="page-title">Privacy</h1>
-      <p class="lede">Workspace keeps your files on your computer.</p>
+      <p class="lede">Your files stay with you.</p>
     </div>
     <!-- Privacy page (20 Nov 2026), from the 5 Planner's draft v0/Privacy page copy.md, written from what the app's code does. The Chrome Web Store will link here for the browser extension. Recheck it whenever a release adds a connection. -->
     <div class="doc">
-      <p>Your pages, databases and pictures stay in the folders you choose, as ordinary files. We don't have a copy of them, and the app doesn't send them anywhere unless you ask it to.</p>
+      <p>Your pages, databases and pictures stay in the folders you choose, as ordinary files. Here is what Workspace sends, and when.</p>
 
-      <h2>What Workspace sends, and when</h2>
+      <h2>Never shared</h2>
       <ul>
-        <li><strong>Update checks.</strong> The app checks for a new version and downloads updates from our update server, hosted by Cloudflare. That request includes your computer's IP address and the app's version, as any download does.</li>
-        <li><strong>Send feedback.</strong> When you send feedback, your message goes to us, along with the details shown before you send: the page you had open, what you had selected, recent keystrokes, and the app's version. With Include diagnostics on, it also includes how the app has been running, such as its processor and memory use, and the app's last log lines, which can include file and folder names. The app keeps that record on your computer for seven days. Nothing is sent until you press Send.</li>
-        <li><strong>Crash reports.</strong> If Workspace or part of it stops unexpectedly, it saves a report on your computer: what went wrong and when, the versions of the app and your computer's system, and the app's last log lines, which can include file and folder names. The next time you open the app, it asks before sending that report to us. If you turn on Send crash reports automatically in Settings, reports are sent when the app opens, without asking. A report can also include how the app has been running, such as its processor and memory use. The setting is off unless you turn it on.</li>
-        <li><strong>Bug reports from your agents.</strong> Only if you turn this on in Settings, your AI agents can report a bug in Workspace to us. Each report is the same kind of message as Send feedback.</li>
+        <li><strong>Your files.</strong> We don't have a copy of them, and the app sends none of them to us unless you put one in feedback yourself.</li>
+        <li><strong>What you do.</strong> No account, no analytics, no tracking or advertising identifiers.</li>
+        <li><strong>Your secrets.</strong> Passwords and keys you keep in Workspace stay in your computer's own secure store (the Keychain on a Mac, Credential Manager on Windows). An agent can use one only on the websites you allow for it.</li>
+      </ul>
+
+      <h2>Shared when you do something</h2>
+      <ul>
+        <li><strong>Link previews.</strong> Pointing at a web link asks that website for its title and picture, to show a preview card. Turn this off in Settings › Editor › Web link previews.</li>
+        <li><strong>HTML files.</strong> Opening an HTML file loads the pictures, styles and scripts it names, as a browser would. Turn this off in Settings › Editor › Load web content in HTML files.</li>
+        <li><strong>Send feedback.</strong> When you send feedback, your message goes to us, along with the details shown before you send: the page you had open, what you had selected, recent keystrokes, and the app's version. With Include diagnostics on, it also includes how the app has been running, such as its processor and memory use, and the app's last log lines, which can include file and folder names. The app keeps that record on your computer for seven days. Nothing is sent until you press Send. If it can't be sent then, the app sends it the next time you open it.</li>
+        <li><strong>Airtable imports.</strong> Reviewing an import checks the attachment links in your export, so it can say what will download and what has expired. Importing downloads them.</li>
         <!-- Taken out 20 Dec 2026 for 1.5.3 (AI keys are switched off in released builds); put back in the release that turns them on:
         <li><strong>AI models, only with your key.</strong> If you add your own key for Anthropic, OpenAI or OpenRouter, the app sends the text of a job you start to that company, under your account and its privacy terms. Without a key, nothing goes to them from Workspace.</li> -->
       </ul>
 
-      <h2>What Workspace never sends</h2>
+      <h2>Shared by itself</h2>
       <ul>
-        <li>No analytics, tracking or advertising identifiers.</li>
-        <li>Not your files, unless you send them yourself in feedback.</li>
-        <li>Not your secrets. Passwords and keys you keep in Workspace stay in your computer's own secure store (the Keychain on a Mac, Credential Manager on Windows).</li>
+        <li><strong>Updates.</strong> The app checks for a new version and downloads updates from our update server, hosted by Cloudflare. That request includes your computer's IP address and the app's version, as any download does, and nothing else. Turn automatic checks off in Settings › About.</li>
+        <li><strong>Crash reports.</strong> If Workspace or part of it stops unexpectedly, it saves a report on your computer: what went wrong and when, the versions of the app and your computer's system, how the app has been running, and its last log lines, which can include file and folder names. The next time you open the app, it asks before sending it. Turn on Send crash reports automatically in Settings › About to send them without asking; it's off unless you do.</li>
+        <li><strong>Bug reports from your agents.</strong> Only if you turn this on in Settings › About, your AI agents can report a bug in Workspace to us, as the same kind of message as Send feedback.</li>
+        <!-- Home Sync's line, for the release that ships it (Brian's approved wording, 28 Dec 2026):
+        <li><strong>Home Sync.</strong> Once you set it up, your files go straight to your own devices, over your network, sealed so only they can read them. They never go through us.</li>
+        -->
       </ul>
 
       <!-- Taken out 25 Nov 2026 (Brian) until the extension ships; the Chrome Web Store kit links here, so put it back before the store upload:
